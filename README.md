@@ -1,0 +1,1 @@
+name gali daur 
